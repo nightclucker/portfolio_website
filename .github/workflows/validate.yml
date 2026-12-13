@@ -22,7 +22,9 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: latest
+          # Pinned: "latest" broke CI when Hugo 0.172 removed .Site.Data
+          # (still used by the theme) and stopped bundling a Sass compiler.
+          hugo-version: '0.162.1'
           extended: true
 
       - name: Build site
