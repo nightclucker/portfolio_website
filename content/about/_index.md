@@ -21,7 +21,7 @@ weight: 1
 
 ## About Me
 
-In my 20 years in the game industry, I’ve had the privilege of contributing to some great franchises such as Temple Run and Gears of War all the time working alongside some truly amazing people.  It’s mind boggling to think that the products we worked on have been played by millions and millions of people.  The Temple Run franchise alone has over a billion downloads.
+In my 20+ years in the game industry, I’ve had the privilege of contributing to some great franchises such as Temple Run and Gears of War all the time working alongside some truly amazing people.  It’s mind boggling to think that the products we worked on have been played by millions and millions of people.  The Temple Run franchise alone has over a billion downloads.
 
 For the last eight years, I've served as the sole DevOps/Build Engineer and Perforce Administrator at Imangi Studios.   I owned everything from CI/CD pipelines and build farm infrastructure to developer support and source control administrator for a studio with distributed workforce. My colleagues call me the Perforce wizard because I've made sure that any issue they had was dealt with quickly as well as providing know-how through documentation, videos, and to make sure others can become wizards too.
 
