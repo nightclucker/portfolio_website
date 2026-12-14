@@ -1,6 +1,7 @@
 ---
 title: "Perforce New Project Setup Script Part 1"
 draft: false
+date: 2026-07-01
 tags: ["Scripting", "Perforce", "Bash"]
 
 description: "A Bash script that bootstraps a new Perforce project by automating depot creation, stream setup, group management, and permissions."

@@ -24,6 +24,7 @@
                         <div class="project-card">
                             <div class="project-card-body">
                                 <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+                                {{ with .Date }}<p class="project-card-date"><time datetime="{{ .Format "2006-01" }}">{{ .Format "Jan 2006" }}</time></p>{{ end }}
                                 {{ with .Description }}<p class="project-card-desc">{{ . }}</p>{{ end }}
                                 {{ with .GetTerms "tags" }}
                                     <ul class="project-card-tags">

@@ -1,6 +1,7 @@
 ---
 title: "Provisioning Perforce Server on AWS with Terraform"
 draft: false
+date: 2026-06-16
 tags: ["Infrastructure as Code", "Infrastructure", "Cloud", "AWS", "Perforce"]
 
 description: "Terraform configuration that provisions a fully functional Perforce (P4) server on AWS."
