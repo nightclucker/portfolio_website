@@ -46,3 +46,8 @@ paginate = 10
     title = "YouTube"
     icon = "fa-youtube"
     url = "https://www.youtube.com/@JustInOps-Engineer"
+[[params.social]]
+    title = "Hitmarker"
+    icon = "fa-crosshairs"
+    style = "solid"  # no Hitmarker brand icon in Font Awesome
+    url = "https://hitmarker.net/justin-hair"

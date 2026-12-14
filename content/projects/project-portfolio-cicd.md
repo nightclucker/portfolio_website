@@ -1,6 +1,7 @@
 ---
 title: "Portfolio Website Pipeline"
 draft: false
+date: 2026-05-20
 tags: ["CI/CD"]
 
 description: "A fully automated static-site deployment workflow for this website using GitHub Actions and Pages."

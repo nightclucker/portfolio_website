@@ -1,6 +1,7 @@
 ---
 title: "Perforce New Project Setup Script Part 2: Building the Same Tool with Claude"
 draft: false
+date: 2026-07-02
 tags: ["Scripting", "Perforce", "Bash", "AI"]
 
 description: "A design-doc-driven rebuild of the Perforce project setup script, this time with Claude doing the planning and implementation."

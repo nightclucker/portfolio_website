@@ -4,6 +4,8 @@ weight: 1
 
 [About Me](#about-me) | [Skills and Tools](#skills-and-tools) | [Notable Credits](#notable-credits) | [Philosophy](#philosophy) | [Work History](#work-history) | [Education](#education) | [Fun Facts](#fun-facts)
 
+**[Download my resume (PDF)](/files/JustinHair-Resume.pdf)**
+
 ## Skills and Tools
 
 |**Category**|**Tools**|
