@@ -81,7 +81,7 @@ As new projects have come online, I've provided ongoing CI/CD and DevOps support
 
 Jenkins | Python | AWS (EC2 Mac, dedicated hosts) | iOS | Android | Claude | Scripting
 
-**Lead DevOps Engineer**
+**Lead DevOps Engineer / Build and Release Engineer**
 | Imangi Studios, LLC | *May 2018 – May 2026*
 
 Walked into a studio with no CI/CD pipeline and a Jenkins server that had already been abandoned once. Rebuilt it from the ground up, this time to last. Designed and implemented a full build and release workflow using Jenkins backed by an on-premise farm of Mac Minis, which later moved to colocation with AWS to scale it when necessary. To make pipelines something developers actually wanted to use, I authored a Jenkins shared library and introduced pipelines-as-code, making builds more reliable and far easier to maintain.
@@ -101,20 +101,20 @@ Alongside the build system work, I owned Perforce support for the studio handlin
 
 Python | Unreal | Linux | Windows | Steam | HTML | Javascript | Perforce | On-Premise Infra | Incredibuild | Scripting
 
-**Associate QA Engineer / Automation Test Coordinator / Software Tester**
+**Sr. Automation Test Coordinator / Sr. Engine Tester / Game Tester**
 | Epic Games, Inc. | *Sep 2006 – Sep 2015*
 
 The first half of my career was rooted in testing and supporting Unreal Engine. It's where I learned what it actually means to be a developer; how to test and troubleshoot, how to build levels and content in the Unreal Editor, how to write and compile code, how to ship, and how to support the people around me without hoarding knowledge.
 
-*Aug 2015 — Sep 2015*
+*Apr 2014 — Sep 2015*
 
 Shifted into automation when Epic needed someone to bring test automation to life inside Unreal. Got up to speed on the Unreal Engine automation framework, then turned around and taught it to others. Partnered with external companies to expand the framework and accelerate test coverage. Also used the role to improve internal developer workflows with one example being a validation task for the UE Marketplace team that automatically checked submitted content and surfaced errors, cutting down their review cycle considerably.
 
-*Aug 2008 — Aug 2015*
+*Aug 2008 — Apr 2014*
 
 Led a team of 15 software testers through years of Unreal Engine releases: UE3, UDK, and UE4. The milestone I'm most proud of: consistently shipping monthly engine updates to licensees and the public without missing a beat. Keeping that cadence reliable across a team of 15, over multiple engine generations, for years, is the kind of thing that looks easy from the outside and isn't. On top of that I also created a lot of test content and levels using the Unreal Engine along with a lot of written test documentation as well. Supported the local artists and engineers with their Unreal Engine and Perforce issues.
 
-*Aug 2006 — Aug 2008*
+*Sep 2006 — Aug 2008*
 
 Where it all started. Black-box tested Gears of War 1, Unreal Tournament 3, and Gears of War 2 across PC, Xbox 360, and PS3 — campaigns, multiplayer, mod support, certification bugs, and everything in between. Learned early how to communicate a bug clearly enough that a developer could actually reproduce and fix it.
 
