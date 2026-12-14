@@ -10,10 +10,10 @@ weight: 1
 
 |**Category**|**Tools**|
 |:---|:---|
-|*CI/CD & Build*|Jenkins \| UrbanCode Deploy \| Sonatype Nexus \| Fastlane \| Python-based build frameworks|
+|*CI/CD & Build*|Jenkins \| UrbanCode Deploy \| Fastlane \| Python-based build frameworks|
 |*Version Control*|Perforce (P4D, P4V, Swarm, P4P) \| Git \| GitHub \| Bitbucket|
 |*Languages*|Python \| Bash/Shell \| PowerShell \| Groovy \| C++ \| HTML|
-|*Cloud & Infrastructure*|AWS \| Docker \| OpenVPN \| On-Prem/On-Metal \| Colocation|
+|*Cloud & Infrastructure*|AWS \| Docker \| Sonatype Nexus \| OpenVPN \| On-Prem/On-Metal \| Colocation|
 |*AI*|Claude \| Microsoft Copilot|
 |*Game Engines*|Unreal Engine \| Unity|
 |*Shipped Platforms*|iOS \| tvOS \| macOS \| Android \| Windows \| PlayStation 4|
